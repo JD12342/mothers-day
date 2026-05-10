@@ -2,6 +2,7 @@
   "name": "mothers-day-letter",
   "private": true,
   "scripts": {
+    "build": "sass \"flowers.scss\":\"flowers.generated.css\" --no-source-map",
     "build:flowers": "sass \"flowers.scss\":\"flowers.generated.css\" --no-source-map",
     "watch:flowers": "sass --watch \"flowers.scss\":\"flowers.generated.css\""
   },
