@@ -1,0 +1,11 @@
+{
+  "name": "mothers-day-letter",
+  "private": true,
+  "scripts": {
+    "build:flowers": "sass \"flowers.scss\":\"flowers.generated.css\" --no-source-map",
+    "watch:flowers": "sass --watch \"flowers.scss\":\"flowers.generated.css\""
+  },
+  "devDependencies": {
+    "sass": "latest"
+  }
+}
